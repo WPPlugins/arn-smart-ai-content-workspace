@@ -1,0 +1,9 @@
+== Changelog ==
+
+= 1.0.0 =
+* First release.
+* AI writing in stages: topic brief, research summary, content plan, section-by-section writing, review and WordPress draft. You can complete the notes, change the plan and edit each section before the next step. Every successful stage is saved; nothing is published automatically.
+* AI through WordPress AI (Settings → Connectors) on WordPress 7.0 or later, or through a direct provider with your own API key, stored encrypted.
+* Translations for German, Spanish, French, Italian, Japanese, Dutch, Polish, Brazilian Portuguese, Russian, Turkish and Arabic. A site or user set to another variant of one of these languages, such as Portuguese (Portugal) or Spanish (Mexico), sees the same translation instead of English.
+* An About Contix screen links to reviews, support, Contix Pro and other ARN Smart products for WordPress. It loads nothing from another server.
+* One row in Tools → Site Health compares the server settings with the minimum values ARN Smart plugins need. It reads settings only.

@@ -1,0 +1,1996 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Contix AI Content Workspace – From Notes to Draft 1.0.0\n"
+"Report-Msgid-Bugs-To: https://arnsmart.com/\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-18 20:05+0000\n"
+"PO-Revision-Date: 2026-11-21 06:47+0000\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: arn-smart-ai-content-workspace\n"
+"X-Generator: ARN çeviri aracı (Claude API)\n"
+
+#: arn-smart-ai-content-workspace.php:94
+msgid "Research summary"
+msgstr "Recherche-Zusammenfassung"
+
+#: arn-smart-ai-content-workspace.php:95
+msgid "Content plan"
+msgstr "Inhaltsplan"
+
+#: arn-smart-ai-content-workspace.php:96
+msgid "Section writing"
+msgstr "Abschnitte schreiben"
+
+#: includes/admin.php:16
+msgid "AI Content Workspace"
+msgstr "KI-Content-Workspace"
+
+#: includes/admin.php:111
+#: includes/admin.php:183
+#: includes/workflow.php:42
+msgid "You do not have permission to perform this action."
+msgstr "Sie haben keine Berechtigung, diese Aktion auszuführen."
+
+#: includes/admin.php:156
+msgid "Invalid action."
+msgstr "Ungültige Aktion."
+
+#: includes/admin.php:160
+msgid "Action completed."
+msgstr "Aktion abgeschlossen."
+
+#: includes/admin.php:167
+msgid "The action could not be completed. Check the settings and server status."
+msgstr "Die Aktion konnte nicht abgeschlossen werden. Prüfen Sie die Einstellungen und den Serverstatus."
+
+#: includes/admin.php:190
+msgid "Topic → research summary → content plan → sections → WordPress draft"
+msgstr "Thema → Recherche-Zusammenfassung → Inhaltsplan → Abschnitte → WordPress-Entwurf"
+
+#: includes/admin.php:192
+msgid "Workspace navigation"
+msgstr "Workspace-Navigation"
+
+#: includes/admin.php:194
+#: includes/admin.php:285
+msgid "Workspaces"
+msgstr "Arbeitsbereiche"
+
+#: includes/admin.php:195
+msgid "AI settings"
+msgstr "KI-Einstellungen"
+
+#: includes/admin.php:220
+#: includes/workflow.php:174
+msgid "The workspace was not found or you do not have access to it."
+msgstr "Der Arbeitsbereich wurde nicht gefunden oder Sie haben keinen Zugriff darauf."
+
+#: includes/admin.php:231
+msgid "AI connection"
+msgstr "KI-Verbindung"
+
+#: includes/admin.php:232
+msgid "The plugin is free; API usage with the selected provider may be paid. Requests are sent only when you start a stage."
+msgstr "Das Plugin ist kostenlos; die API-Nutzung beim gewählten Anbieter kann kostenpflichtig sein. Anfragen werden nur gesendet, wenn Sie eine Phase starten."
+
+#: includes/admin.php:233
+msgid "The AI provider, API key, model and monthly limits are set for all ARN Free plugins under Settings → ARN Free AI. Choose a model that supports JSON object output."
+msgstr "KI-Anbieter, API-Schlüssel, Modell und monatliche Limits werden für alle ARN Free Plugins unter Einstellungen → ARN Free AI festgelegt. Wählen Sie ein Modell, das JSON-Objekt-Ausgabe unterstützt."
+
+#: includes/admin.php:235
+msgid "AI is set up for text work."
+msgstr "KI ist für Textarbeit eingerichtet."
+
+#: includes/admin.php:237
+msgid "AI is not ready for this plugin yet: choose a provider, enter your API key and allow this plugin under Settings → ARN Free AI."
+msgstr "KI ist für dieses Plugin noch nicht bereit: Wählen Sie unter Einstellungen → ARN Free AI einen Anbieter, geben Sie Ihren API-Schlüssel ein und erlauben Sie dieses Plugin."
+
+#: includes/admin.php:239
+msgid "Open ARN Free AI settings"
+msgstr "ARN Free AI-Einstellungen öffnen"
+
+#: includes/admin.php:243
+msgid "I agree that the topic, audience, source notes and generated sections are sent to the selected AI provider."
+msgstr "Ich stimme zu, dass Thema, Zielgruppe, Quellnotizen und generierte Abschnitte an den gewählten KI-Anbieter gesendet werden."
+
+#: includes/admin.php:244
+msgid "Remove settings and workspace records when the plugin is deleted; keep WordPress drafts. ARN Free AI settings and usage are removed too when no other ARN Free plugin uses them."
+msgstr "Einstellungen und Arbeitsbereich-Einträge beim Löschen des Plugins entfernen; WordPress-Entwürfe behalten. ARN Free AI-Einstellungen und -Nutzungsdaten werden ebenfalls entfernt, wenn kein anderes ARN Free Plugin sie verwendet."
+
+#: includes/admin.php:252
+msgid "Do not put confidential or personal data, or data you are not authorized to share, in the source notes."
+msgstr "Tragen Sie keine vertraulichen oder personenbezogenen Daten oder Daten, zu deren Weitergabe Sie nicht berechtigt sind, in die Quellnotizen ein."
+
+#: includes/admin.php:253
+msgid "The data is sent only to the provider chosen under Settings → ARN Free AI, under that provider's terms and privacy policy."
+msgstr "Die Daten werden nur an den unter Einstellungen → ARN Free AI gewählten Anbieter gesendet, gemäß dessen Nutzungsbedingungen und Datenschutzerklärung."
+
+#: includes/admin.php:254
+#: includes/arn-free-ai/view-admin.php:633
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+#: includes/admin.php:260
+msgid "New workspace"
+msgstr "Neuer Arbeitsbereich"
+
+#: includes/admin.php:261
+msgid "Research is based on the source notes you provide. There is no automatic web browsing and no claim of verified sources."
+msgstr "Die Recherche basiert auf den von Ihnen bereitgestellten Quellnotizen. Es gibt kein automatisches Durchsuchen des Webs und keine Behauptung verifizierter Quellen."
+
+#: includes/admin.php:263
+msgid "Topic / keyword"
+msgstr "Thema / Keyword"
+
+#: includes/admin.php:264
+msgid "Target audience"
+msgstr "Zielgruppe"
+
+#: includes/admin.php:265
+msgid "Content goal and search intent"
+msgstr "Inhaltsziel und Suchintention"
+
+#: includes/admin.php:266
+msgid "Content language"
+msgstr "Inhaltssprache"
+
+#: includes/admin.php:266
+msgid "English"
+msgstr "Englisch"
+
+#: includes/admin.php:267
+msgid "Target region"
+msgstr "Zielregion"
+
+#: includes/admin.php:268
+#: includes/admin.php:361
+msgid "Source notes, links and editorial guidelines"
+msgstr "Quellnotizen, Links und redaktionelle Richtlinien"
+
+#: includes/admin.php:269
+msgid "Create workspace"
+msgstr "Arbeitsbereich erstellen"
+
+#: includes/admin.php:291
+msgid "No workspaces yet."
+msgstr "Noch keine Arbeitsbereiche."
+
+#: includes/admin.php:295
+msgid "Previous page"
+msgstr "Vorherige Seite"
+
+#: includes/admin.php:298
+msgid "Next page"
+msgstr "Nächste Seite"
+
+#. translators: 1: number of written sections, 2: number of planned sections, 3: total tokens used by successful stages.
+#: includes/admin.php:315
+#, php-format
+msgid "Completed sections: %1$d / %2$d · Total tokens of successful stages: %3$d"
+msgstr "Abgeschlossene Abschnitte: %1$d / %2$d · Tokens erfolgreicher Phasen insgesamt: %3$d"
+
+#: includes/admin.php:322
+msgid "Topic and source notes"
+msgstr "Thema und Quellnotizen"
+
+#: includes/admin.php:327
+msgid "Research summary — not yet verified"
+msgstr "Recherchezusammenfassung – noch nicht geprüft"
+
+#: includes/admin.php:330
+msgid "Questions to answer"
+msgstr "Zu beantwortende Fragen"
+
+#: includes/admin.php:331
+msgid "Concepts"
+msgstr "Konzepte"
+
+#: includes/admin.php:332
+msgid "Evidence and information gaps"
+msgstr "Belege und Informationslücken"
+
+#: includes/admin.php:356
+msgid "Create research summary"
+msgstr "Recherchezusammenfassung erstellen"
+
+#: includes/admin.php:362
+msgid "Create content plan"
+msgstr "Inhaltsplan erstellen"
+
+#: includes/admin.php:425
+msgid "Write next section"
+msgstr "Nächsten Abschnitt schreiben"
+
+#: includes/admin.php:377
+msgid "Review the draft"
+msgstr "Entwurf prüfen"
+
+#: includes/admin.php:378
+msgid "AI output can contain mistakes. Have a person review the sources and the text. This plugin does not verify or publish content."
+msgstr "KI-Ausgaben können Fehler enthalten. Lassen Sie Quellen und Text von einer Person prüfen. Dieses Plugin prüft oder veröffentlicht keine Inhalte."
+
+#: includes/admin.php:407
+msgid "Title"
+msgstr "Titel"
+
+#: includes/admin.php:408
+msgid "Introduction (HTML)"
+msgstr "Einleitung (HTML)"
+
+#: includes/admin.php:84
+msgid "Save text changes"
+msgstr "Textänderungen speichern"
+
+#: includes/admin.php:381
+msgid "Save as WordPress draft"
+msgstr "Als WordPress-Entwurf speichern"
+
+#: includes/admin.php:384
+msgid "The workflow ends here. Post-draft operations are not included in this plugin."
+msgstr "Der Workflow endet hier. Vorgänge nach dem Entwurf sind in diesem Plugin nicht enthalten."
+
+#: includes/admin.php:386
+msgid "Open WordPress draft"
+msgstr "WordPress-Entwurf öffnen"
+
+#: includes/admin.php:391
+msgid "Remove workspace record"
+msgstr "Arbeitsbereich-Eintrag entfernen"
+
+#: includes/admin.php:395
+msgid "I confirm the permanent deletion of this workspace record and its research notes. The WordPress draft will be kept."
+msgstr "Ich bestätige das endgültige Löschen dieses Arbeitsbereich-Eintrags und seiner Recherchenotizen. Der WordPress-Entwurf bleibt erhalten."
+
+#: includes/admin.php:397
+msgid "Delete workspace record"
+msgstr "Arbeitsbereich-Eintrag löschen"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:226
+msgid "The plugin is not registered with ARN Free AI."
+msgstr "Das Plugin ist nicht bei ARN Free AI registriert."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:234
+msgid "Another ARN Free plugin uses the same namespace."
+msgstr "Ein anderes ARN-Free-Plugin verwendet denselben Namensraum."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:255
+msgid "The plugin did not give a list of abilities."
+msgstr "Das Plugin hat keine Liste von Fähigkeiten angegeben."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:317
+msgid "The plugin gave no namespace for its abilities."
+msgstr "Das Plugin hat keinen Namensraum für seine Fähigkeiten angegeben."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:320
+msgid "The namespace of the abilities has an unexpected form."
+msgstr "Der Namensraum der Fähigkeiten hat eine unerwartete Form."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:323
+msgid "The namespace of the abilities is reserved."
+msgstr "Der Namensraum der Fähigkeiten ist reserviert."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:355
+msgid "The name has an unexpected form: lowercase letters, digits and single hyphens, at most 48 characters."
+msgstr "Der Name hat eine unerwartete Form: Kleinbuchstaben, Ziffern und einzelne Bindestriche, höchstens 48 Zeichen."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:358
+msgid "The definition is not a list of fields."
+msgstr "Die Definition ist keine Liste von Feldern."
+
+#. translators: %s: field names.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:364
+#, php-format
+msgid "Unknown fields: %s."
+msgstr "Unbekannte Felder: %s."
+
+#. translators: %s: field names.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:369
+#, php-format
+msgid "Missing fields: %s."
+msgstr "Fehlende Felder: %s."
+
+#. translators: 1: field name, 2: most characters.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:375
+#, php-format
+msgid "The %1$s must be text of at most %2$d characters."
+msgstr "%1$s muss ein Text mit höchstens %2$d Zeichen sein."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:381
+msgid "The family has an unexpected form."
+msgstr "Die Familie hat eine unerwartete Form."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:384
+msgid "The name must start with its family and a hyphen."
+msgstr "Der Name muss mit seiner Familie und einem Bindestrich beginnen."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:389
+msgid "The mode must be read, draft or plan."
+msgstr "Der Modus muss read, draft oder plan sein."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:394
+msgid "The capability has an unexpected form."
+msgstr "Die Berechtigung hat eine unerwartete Form."
+
+#. translators: %s: field name.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:408
+#, php-format
+msgid "The %s callback cannot be called."
+msgstr "Der Callback %s kann nicht aufgerufen werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:397
+msgid "uses_ai must be true or false."
+msgstr "uses_ai muss true oder false sein."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:414
+msgid "The version must be a whole number from 1."
+msgstr "Die Version muss eine ganze Zahl ab 1 sein."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:421
+msgid "Only a plan ability can give changes."
+msgstr "Nur eine Plan-Fähigkeit kann Änderungen liefern."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:425
+msgid "changes must give callable read and write entries and may give a callable permission entry."
+msgstr "changes muss aufrufbare read- und write-Einträge enthalten und kann einen aufrufbaren permission-Eintrag enthalten."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:432
+msgid "the top level must be of type object"
+msgstr "die oberste Ebene muss vom Typ object sein"
+
+#. translators: 1: input_schema or output_schema, 2: reason.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:436
+#, php-format
+msgid "The %1$s is refused: %2$s."
+msgstr "%1$s wird abgelehnt: %2$s."
+
+#. translators: %s: field names.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:446
+#, php-format
+msgid "A plan ability must return a pending change with these fields: %s."
+msgstr "Eine Plan-Fähigkeit muss eine ausstehende Änderung mit diesen Feldern zurückgeben: %s."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:502
+msgid "a schema is not a list of keywords"
+msgstr "ein Schema ist keine Liste von Schlüsselwörtern"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:505
+msgid "the schema is nested too deep"
+msgstr "das Schema ist zu tief verschachtelt"
+
+#. translators: %s: schema keyword.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:511
+#, php-format
+msgid "the keyword %s is not allowed"
+msgstr "das Schlüsselwort %s ist nicht erlaubt"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:516
+msgid "every schema needs a known type"
+msgstr "jedes Schema braucht einen bekannten Typ"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:520
+msgid "an enum must be a list of single values"
+msgstr "ein enum muss eine Liste einzelner Werte sein"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:526
+msgid "every string needs a maxLength of at most 2000"
+msgstr "jeder string braucht eine maxLength von höchstens 2000"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:529
+msgid "the string format is not allowed"
+msgstr "das string-Format ist nicht erlaubt"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:536
+msgid "every array needs a maxItems of at most 100"
+msgstr "jedes array braucht eine maxItems von höchstens 100"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:539
+msgid "every array needs one items schema"
+msgstr "jedes array braucht genau ein items-Schema"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:549
+msgid "every object needs \"additionalProperties\": false"
+msgstr "jedes object braucht \"additionalProperties\": false"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:553
+msgid "the properties of an object must be a list"
+msgstr "die Eigenschaften eines object müssen eine Liste sein"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:557
+msgid "a property name has an unexpected form"
+msgstr "ein Eigenschaftsname hat eine unerwartete Form"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:565
+msgid "a required property is not defined"
+msgstr "eine erforderliche Eigenschaft ist nicht definiert"
+
+#. translators: %s: plugin name.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:596
+#, php-format
+msgid "Abilities of %s for AI agents. They create drafts and pending changes; publishing and applying stay with a person in wp-admin."
+msgstr "Fähigkeiten von %s für KI-Agenten. Sie erstellen Entwürfe und ausstehende Änderungen; Veröffentlichen und Anwenden bleiben bei einer Person in wp-admin."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:729
+msgid "An ability cannot start another ability."
+msgstr "Eine Fähigkeit kann keine andere Fähigkeit starten."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:737
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:847
+msgid "The AI agent log of this site is not ready, so the ability did not run. An administrator opens Settings → ARN Free AI once to finish the setup."
+msgstr "Das KI-Agenten-Protokoll dieser Website ist nicht bereit, daher wurde die Fähigkeit nicht ausgeführt. Ein Administrator öffnet einmal Einstellungen → ARN Free AI, um die Einrichtung abzuschließen."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:865
+msgid "Log in to use this ability."
+msgstr "Melden Sie sich an, um diese Fähigkeit zu nutzen."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:891
+msgid "Your WordPress user cannot use this ability."
+msgstr "Ihr WordPress-Benutzer kann diese Fähigkeit nicht nutzen."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:901
+msgid "You cannot use this item, or it does not exist."
+msgstr "Sie können dieses Element nicht verwenden, oder es existiert nicht."
+
+#. translators: %d: seconds.
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:939
+#, php-format
+msgid "Too many ability calls in the last hour. Try again in %d seconds."
+msgstr "Zu viele Fähigkeitsaufrufe in der letzten Stunde. Versuchen Sie es in %d Sekunden erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:1057
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:1068
+msgid "The ability could not finish."
+msgstr "Die Fähigkeit konnte nicht abgeschlossen werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:1077
+msgid "This ability is turned off on this site."
+msgstr "Diese Fähigkeit ist auf dieser Website deaktiviert."
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-context.php:210
+msgid "This ability does not use the AI connection of the site."
+msgstr "Diese Fähigkeit verwendet die KI-Verbindung der Website nicht."
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-context.php:213
+#: includes/arn-free-ai/class-arn-free-ai.php:645
+msgid "The plugin sent an AI request in an unsupported format."
+msgstr "Das Plugin hat eine KI-Anfrage in einem nicht unterstützten Format gesendet."
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-context.php:232
+msgid "This ability cannot create pending changes."
+msgstr "Diese Fähigkeit kann keine ausstehenden Änderungen erstellen."
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:362
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:378
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:414
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:435
+msgid "ARN Free AI agent log"
+msgstr "ARN Free AI Agenten-Protokoll"
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:418
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:439
+#: includes/arn-free-ai/view-admin.php:801
+msgid "Time (UTC)"
+msgstr "Zeit (UTC)"
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:422
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:443
+#: includes/arn-free-ai/view-admin.php:802
+msgid "Ability"
+msgstr "Fähigkeit"
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:426
+#: includes/arn-free-ai/view-admin.php:807
+msgid "Pending change"
+msgstr "Ausstehende Änderung"
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:447
+#: includes/arn-free-ai/view-admin.php:804
+msgid "Access"
+msgstr "Zugang"
+
+#: includes/arn-free-ai/class-arn-free-ai-ability-log.php:451
+#: includes/arn-free-ai/view-admin.php:805
+msgid "Result"
+msgstr "Ergebnis"
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:185
+msgid "Working…"
+msgstr "Wird bearbeitet …"
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:186
+msgid "The request failed. Reload the page and try again."
+msgstr "Die Anfrage ist fehlgeschlagen. Laden Sie die Seite neu und versuchen Sie es erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:187
+msgid "Remove the saved key for this provider?"
+msgstr "Den gespeicherten Schlüssel für diesen Anbieter entfernen?"
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:188
+msgid "Delete the whole AI usage history of this site?"
+msgstr "Den gesamten KI-Nutzungsverlauf dieser Website löschen?"
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:190
+#: includes/arn-free-ai/view-admin.php:26
+msgid "No key yet"
+msgstr "Noch kein Schlüssel"
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:191
+#: includes/arn-free-ai/view-admin.php:27
+msgid "Key from wp-config.php"
+msgstr "Schlüssel aus wp-config.php"
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:193
+msgid "Pick a model from the list in the Model ID box."
+msgstr "Wählen Sie im Feld „Modell-ID“ ein Modell aus der Liste."
+
+#. translators: 1: milliseconds, 2: provider and model.
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:685
+#, php-format
+msgid "Connection works. The AI answered in %1$d ms (%2$s)."
+msgstr "Verbindung funktioniert. Die KI hat in %1$d ms geantwortet (%2$s)."
+
+#. translators: 1: input tokens, 2: output tokens.
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:691
+#, php-format
+msgid "Tokens: %1$s in / %2$s out."
+msgstr "Tokens: %1$s Eingabe / %2$s Ausgabe."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:696
+msgid "(estimated)"
+msgstr "(geschätzt)"
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:728
+#: includes/arn-free-ai/class-arn-free-ai.php:469
+msgid "Enter the API key again to use it with a new endpoint."
+msgstr "Geben Sie den API-Schlüssel erneut ein, um ihn mit einem neuen Endpunkt zu verwenden."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:733
+msgid "Enter the API key for this provider first."
+msgstr "Geben Sie zuerst den API-Schlüssel für diesen Anbieter ein."
+
+#. translators: %d: number of models.
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:745
+#, php-format
+msgid "%d model found."
+msgid_plural "%d models found."
+msgstr[0] "%d Modell gefunden."
+msgstr[1] "%d Modelle gefunden."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:760
+msgid "Unknown provider."
+msgstr "Unbekannter Anbieter."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:781
+msgid "The saved key could not be removed."
+msgstr "Der gespeicherte Schlüssel konnte nicht entfernt werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:784
+msgid "The saved key was removed."
+msgstr "Der gespeicherte Schlüssel wurde entfernt."
+
+#. translators: %s: constant name.
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:793
+#, php-format
+msgid "The key in wp-config.php (%s) is still used; remove that line to stop it."
+msgstr "Der Schlüssel in wp-config.php (%s) wird weiterhin verwendet; entfernen Sie diese Zeile, um dies zu beenden."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:814
+msgid "The usage history could not be deleted."
+msgstr "Der Nutzungsverlauf konnte nicht gelöscht werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:817
+msgid "The usage history was deleted."
+msgstr "Der Nutzungsverlauf wurde gelöscht."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1048
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1057
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1073
+msgid "You do not have permission to do this."
+msgstr "Sie haben keine Berechtigung dazu."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1069
+msgid "The page has expired. Reload it and try again."
+msgstr "Die Seite ist abgelaufen. Laden Sie sie neu und versuchen Sie es erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1083
+msgid "This site uses the AI connection of the network administrator, so it cannot be tested or changed here."
+msgstr "Diese Website verwendet die KI-Verbindung des Netzwerk-Administrators, daher kann sie hier weder getestet noch geändert werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1104
+msgid "The request contained unexpected values. Reload the page and try again."
+msgstr "Die Anfrage enthielt unerwartete Werte. Laden Sie die Seite neu und versuchen Sie es erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1135
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1136
+msgid "The old AI settings of the plugin were removed."
+msgstr "Die alten KI-Einstellungen des Plugins wurden entfernt."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1137
+msgid "All ARN Free AI settings, keys and usage were deleted."
+msgstr "Alle ARN Free AI-Einstellungen, Schlüssel und Nutzungsdaten wurden gelöscht."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1141
+msgid "The settings were changed in another window. Nothing was saved; check the values below and save again."
+msgstr "Die Einstellungen wurden in einem anderen Fenster geändert. Es wurde nichts gespeichert; prüfen Sie die Werte unten und speichern Sie erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1142
+#: includes/arn-free-ai/class-arn-free-ai.php:229
+#: includes/arn-free-ai/class-arn-free-ai.php:260
+#: includes/arn-free-ai/class-arn-free-ai.php:300
+msgid "The settings are being saved elsewhere. Try again in a moment."
+msgstr "Die Einstellungen werden gerade an anderer Stelle gespeichert. Versuchen Sie es gleich noch einmal."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1143
+msgid "This server cannot encrypt API keys (OpenSSL with AES-256-GCM is missing). Nothing was saved. You can put the key in wp-config.php instead."
+msgstr "Dieser Server kann API-Schlüssel nicht verschlüsseln (OpenSSL mit AES-256-GCM fehlt). Es wurde nichts gespeichert. Sie können den Schlüssel stattdessen in wp-config.php eintragen."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1144
+msgid "An API key has an unexpected form (spaces, characters other than letters, digits and symbols, or more than 1024 characters). Nothing was saved."
+msgstr "Ein API-Schlüssel hat ein unerwartetes Format (Leerzeichen, andere Zeichen als Buchstaben, Ziffern und Symbole oder mehr als 1024 Zeichen). Es wurde nichts gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1145
+msgid "The form contained unexpected values. Nothing was saved; reload the page and save again."
+msgstr "Das Formular enthielt unerwartete Werte. Es wurde nichts gespeichert; laden Sie die Seite neu und speichern Sie erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1146
+msgid "The compatible provider address must be a public HTTPS address. Nothing was saved."
+msgstr "Die Adresse des kompatiblen Anbieters muss eine öffentliche HTTPS-Adresse sein. Es wurde nichts gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1147
+msgid "WordPress AI needs WordPress 7.0 or later. Nothing was saved."
+msgstr "WordPress AI erfordert WordPress 7.0 oder höher. Es wurde nichts gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1148
+msgid "Enter the API key again or remove the saved key before changing the compatible provider address. Nothing was saved."
+msgstr "Geben Sie den API-Schlüssel erneut ein oder entfernen Sie den gespeicherten Schlüssel, bevor Sie die Adresse des kompatiblen Anbieters ändern. Es wurde nichts gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1149
+msgid "Tick the confirmation box to delete all ARN Free AI data."
+msgstr "Aktivieren Sie das Bestätigungskästchen, um alle ARN Free AI-Daten zu löschen."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1150
+msgid "The old AI settings could not be removed. Try again, or contact support."
+msgstr "Die alten KI-Einstellungen konnten nicht entfernt werden. Versuchen Sie es erneut oder wenden Sie sich an den Support."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1151
+msgid "The network AI settings and the network key were deleted. Every site uses its own AI settings again."
+msgstr "Die KI-Einstellungen des Netzwerks und der Netzwerkschlüssel wurden gelöscht. Jede Website verwendet wieder ihre eigenen KI-Einstellungen."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1152
+msgid "Tick the confirmation box to delete the network AI settings."
+msgstr "Aktivieren Sie das Bestätigungskästchen, um die KI-Einstellungen des Netzwerks zu löschen."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1153
+msgid "AI agent abilities need WordPress 6.9 or later. Nothing was saved."
+msgstr "Fähigkeiten für KI-Agenten erfordern WordPress 6.9 oder neuer. Es wurde nichts gespeichert."
+
+#. translators: %d: highest limit.
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1155
+#, php-format
+msgid "Each AI agent limit must be a whole number from 1 to %d. Nothing was saved."
+msgstr "Jedes KI-Agenten-Limit muss eine ganze Zahl von 1 bis %d sein. Es wurde nichts gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1156
+msgid "The AI agent settings were saved, but the AI agent log could not be created, so no ability runs yet. Open this screen again to retry."
+msgstr "Die KI-Agenten-Einstellungen wurden gespeichert, aber das KI-Agenten-Protokoll konnte nicht erstellt werden, daher läuft noch keine Fähigkeit. Öffnen Sie diesen Bildschirm erneut, um es noch einmal zu versuchen."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1157
+msgid "The change was applied."
+msgstr "Die Änderung wurde angewendet."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1158
+msgid "The change was applied, but some of its settings were changed again while it was being saved, by another save at the same time or by the plugin itself. Undo will keep them."
+msgstr "Die Änderung wurde angewendet, aber einige ihrer Einstellungen wurden während des Speicherns erneut geändert, durch ein gleichzeitiges anderes Speichern oder durch das Plugin selbst. Beim Rückgängigmachen bleiben sie erhalten."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1159
+msgid "The change was undone."
+msgstr "Die Änderung wurde rückgängig gemacht."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1160
+msgid "Some settings of the change were restored. The others were changed again after the change was applied, so they were kept."
+msgstr "Einige Einstellungen der Änderung wurden wiederhergestellt. Die anderen wurden nach dem Anwenden der Änderung erneut geändert und daher beibehalten."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1161
+msgid "Some settings of the change were restored. The others were changed again, after the change was applied or while it was being saved, so they were kept."
+msgstr "Einige Einstellungen der Änderung wurden wiederhergestellt. Die anderen wurden nach dem Anwenden der Änderung oder während des Speicherns erneut geändert und daher beibehalten."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1162
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:1019
+msgid "This change does not exist or you cannot review it."
+msgstr "Diese Änderung existiert nicht oder Sie können sie nicht prüfen."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1163
+msgid "The plugin that planned this change is not active or no longer offers this ability. Nothing was changed."
+msgstr "Das Plugin, das diese Änderung geplant hat, ist nicht aktiv oder bietet diese Fähigkeit nicht mehr an. Es wurde nichts geändert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1164
+msgid "Another change to the same settings is being decided. Reload and try again."
+msgstr "Über eine andere Änderung an denselben Einstellungen wird gerade entschieden. Laden Sie neu und versuchen Sie es erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1165
+msgid "The change is not in a state that allows this any more. Reload to see its current state."
+msgstr "Die Änderung ist nicht mehr in einem Zustand, der dies erlaubt. Laden Sie neu, um ihren aktuellen Zustand zu sehen."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1166
+msgid "This change expired. Ask the agent for a new plan."
+msgstr "Diese Änderung ist abgelaufen. Bitten Sie den Agenten um einen neuen Plan."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1167
+msgid "These settings changed after the plan was made, so it was not applied. Ask the agent for a new plan."
+msgstr "Diese Einstellungen wurden nach Erstellung des Plans geändert, daher wurde er nicht angewendet. Bitten Sie den Agenten um einen neuen Plan."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1168
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:785
+msgid "The current settings could not be read. Nothing was changed."
+msgstr "Die aktuellen Einstellungen konnten nicht gelesen werden. Es wurde nichts geändert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1169
+msgid "The plugin could not save the settings. Nothing more was changed."
+msgstr "Das Plugin konnte die Einstellungen nicht speichern. Sonst wurde nichts geändert."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1170
+msgid "Every setting of this change was changed again after it was applied, so nothing was undone."
+msgstr "Jede Einstellung dieser Änderung wurde nach dem Übernehmen erneut geändert, daher wurde nichts rückgängig gemacht."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1171
+msgid "Every setting of this change was changed again, after it was applied or while it was being saved, so nothing was undone."
+msgstr "Jede Einstellung dieser Änderung wurde erneut geändert, nach dem Übernehmen oder während des Speicherns, daher wurde nichts rückgängig gemacht."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:208
+msgid "The pending change store is not set up yet. An administrator opens Settings → ARN Free AI once to finish the setup."
+msgstr "Der Speicher für ausstehende Änderungen ist noch nicht eingerichtet. Ein Administrator öffnet einmal Einstellungen → ARN Free AI, um die Einrichtung abzuschließen."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:212
+msgid "The change target must be 1 to 64 lowercase letters, digits, hyphens, underscores or colons."
+msgstr "Das Änderungsziel muss aus 1 bis 64 Kleinbuchstaben, Ziffern, Bindestrichen, Unterstrichen oder Doppelpunkten bestehen."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:215
+msgid "A pending change needs 1 to 50 fields."
+msgstr "Eine ausstehende Änderung benötigt 1 bis 50 Felder."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:222
+msgid "Every field needs a key of lowercase letters, digits, dots, hyphens or underscores and a planned value of plain values, up to 2000 characters each."
+msgstr "Jedes Feld benötigt einen Schlüssel aus Kleinbuchstaben, Ziffern, Punkten, Bindestrichen oder Unterstrichen und einen geplanten Wert aus einfachen Werten mit jeweils höchstens 2000 Zeichen."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:239
+msgid "The preview address must be an address of this site."
+msgstr "Die Vorschauadresse muss eine Adresse dieser Website sein."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:251
+msgid "Every current and planned value must fit in 2000 characters as text, so a person can review it whole."
+msgstr "Jeder aktuelle und geplante Wert muss als Text in 2000 Zeichen passen, damit eine Person ihn vollständig prüfen kann."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:257
+msgid "The planned values are the same as the current ones. There is nothing to review."
+msgstr "Die geplanten Werte entsprechen den aktuellen. Es gibt nichts zu prüfen."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:268
+msgid "The planned values could not be stored."
+msgstr "Die geplanten Werte konnten nicht gespeichert werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:290
+msgid "The pending change could not be saved. Nothing was changed."
+msgstr "Die ausstehende Änderung konnte nicht gespeichert werden. Es wurde nichts geändert."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:725
+msgid "groups must be a list of field key lists."
+msgstr "groups muss eine Liste von Feldschlüssel-Listen sein."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:732
+msgid "Every group must list at least two field keys."
+msgstr "Jede Gruppe muss mindestens zwei Feldschlüssel enthalten."
+
+#: includes/arn-free-ai/class-arn-free-ai-changes.php:738
+msgid "A group lists a field key that is not planned or is already in another group."
+msgstr "Eine Gruppe enthält einen Feldschlüssel, der nicht geplant ist oder bereits in einer anderen Gruppe steht."
+
+#: includes/arn-free-ai/class-arn-free-ai-media.php:29
+msgid "The image could not be found in the media library."
+msgstr "Das Bild wurde in der Mediathek nicht gefunden."
+
+#: includes/arn-free-ai/class-arn-free-ai-media.php:34
+msgid "Only JPEG, PNG, WebP and GIF images can be sent to the AI."
+msgstr "Nur JPEG-, PNG-, WebP- und GIF-Bilder können an die KI gesendet werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-media.php:79
+msgid "No readable copy of this image up to 4 MB was found, so nothing was sent."
+msgstr "Es wurde keine lesbare Kopie dieses Bildes bis 4 MB gefunden, daher wurde nichts gesendet."
+
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:48
+msgid "The old AI settings could not be read."
+msgstr "Die alten KI-Einstellungen konnten nicht gelesen werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:164
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:186
+msgid "The migration is already running in another window."
+msgstr "Die Migration läuft bereits in einem anderen Fenster."
+
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:243
+msgid "An old API key could not be stored safely, so nothing was changed."
+msgstr "Ein alter API-Schlüssel konnte nicht sicher gespeichert werden, daher wurde nichts geändert."
+
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:323
+msgid "AI usage storage is not ready yet."
+msgstr "Der Speicher für die KI-Nutzung ist noch nicht bereit."
+
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:333
+msgid "Old AI usage could not be imported."
+msgstr "Die alte KI-Nutzung konnte nicht importiert werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:341
+msgid "The imported AI usage does not match the old totals, so the old data was kept."
+msgstr "Die importierte KI-Nutzung stimmt nicht mit den alten Summen überein, daher wurden die alten Daten beibehalten."
+
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:400
+msgid "An old API key could not be removed from the plugin settings."
+msgstr "Ein alter API-Schlüssel konnte nicht aus den Plugin-Einstellungen entfernt werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-migration.php:408
+msgid "Old AI usage could not be removed from the plugin settings."
+msgstr "Die alte KI-Nutzung konnte nicht aus den Plugin-Einstellungen entfernt werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:79
+msgid "OpenAI-compatible / self-hosted"
+msgstr "OpenAI-kompatibel / selbst gehostet"
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:113
+msgid "Choose an AI provider under Settings → ARN Free AI."
+msgstr "Wählen Sie unter Einstellungen → ARN Free AI einen KI-Anbieter aus."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:149
+#: includes/arn-free-ai/class-arn-free-ai.php:460
+msgid "Choose a provider first."
+msgstr "Wählen Sie zuerst einen Anbieter aus."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:156
+msgid "Enter the full chat-completions address first (it ends with /chat/completions)."
+msgstr "Geben Sie zuerst die vollständige Chat-Completions-Adresse ein (sie endet mit /chat/completions)."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:197
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:564
+msgid "The AI provider could not be reached."
+msgstr "Der KI-Anbieter konnte nicht erreicht werden."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:232
+msgid "The provider returned no chat models for this key."
+msgstr "Der Anbieter hat für diesen Schlüssel keine Chat-Modelle zurückgegeben."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:261
+msgid "The provider address must be a public HTTPS address."
+msgstr "Die Anbieteradresse muss eine öffentliche HTTPS-Adresse sein."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:561
+msgid "The AI provider did not answer in time. Try again, or choose a faster model."
+msgstr "Der KI-Anbieter hat nicht rechtzeitig geantwortet. Versuchen Sie es erneut oder wählen Sie ein schnelleres Modell."
+
+#. translators: %d: how many times the request was sent.
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:622
+#, php-format
+msgid "The AI provider refused the request because of a rate limit or quota (HTTP 429). It was tried %d time. Wait a minute, check the plan or quota in your provider account, or choose another model."
+msgid_plural "The AI provider refused the request because of a rate limit or quota (HTTP 429). It was tried %d times. Wait a minute, check the plan or quota in your provider account, or choose another model."
+msgstr[0] "Der KI-Anbieter hat die Anfrage wegen eines Ratenlimits oder Kontingents abgelehnt (HTTP 429). Es wurde %d Mal versucht. Warten Sie eine Minute, prüfen Sie den Tarif oder das Kontingent in Ihrem Anbieterkonto oder wählen Sie ein anderes Modell."
+msgstr[1] "Der KI-Anbieter hat die Anfrage wegen eines Ratenlimits oder Kontingents abgelehnt (HTTP 429). Es wurde %d Mal versucht. Warten Sie eine Minute, prüfen Sie den Tarif oder das Kontingent in Ihrem Anbieterkonto oder wählen Sie ein anderes Modell."
+
+#. translators: 1: HTTP status code, 2: how many times the request was sent.
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:626
+#, php-format
+msgid "The AI provider is busy right now (HTTP %1$d). It was tried %2$d time. Try again in a few minutes, or choose another model."
+msgid_plural "The AI provider is busy right now (HTTP %1$d). It was tried %2$d times. Try again in a few minutes, or choose another model."
+msgstr[0] "Der KI-Anbieter ist gerade ausgelastet (HTTP %1$d). Es wurde %2$d Mal versucht. Versuchen Sie es in einigen Minuten erneut oder wählen Sie ein anderes Modell."
+msgstr[1] "Der KI-Anbieter ist gerade ausgelastet (HTTP %1$d). Es wurde %2$d Mal versucht. Versuchen Sie es in einigen Minuten erneut oder wählen Sie ein anderes Modell."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:634
+msgid "The model used up its output budget before returning text. Choose a model without long reasoning, or try again."
+msgstr "Das Modell hat sein Ausgabebudget aufgebraucht, bevor es Text zurückgegeben hat. Wählen Sie ein Modell ohne langes Reasoning oder versuchen Sie es erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:636
+msgid "The model refused to answer this request."
+msgstr "Das Modell hat die Beantwortung dieser Anfrage verweigert."
+
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:638
+msgid "The model returned no usable text. Check that this is a chat model your account can use."
+msgstr "Das Modell hat keinen verwendbaren Text zurückgegeben. Prüfen Sie, ob es sich um ein Chat-Modell handelt, das Ihr Konto nutzen kann."
+
+#. translators: 1: HTTP status code, 2: message from the provider.
+#: includes/arn-free-ai/class-arn-free-ai-providers.php:703
+#, php-format
+msgid "The AI provider rejected the request (HTTP %1$d). Check the key, the model and your account. %2$s"
+msgstr "Der KI-Anbieter hat die Anfrage abgelehnt (HTTP %1$d). Prüfen Sie den Schlüssel, das Modell und Ihr Konto. %2$s"
+
+#: includes/arn-free-ai/class-arn-free-ai-usage.php:266
+msgid "The monthly AI limit is reached, so no request was sent. Raise or clear the limit under Settings → ARN Free AI, or wait until next month."
+msgstr "Das monatliche KI-Limit ist erreicht, daher wurde keine Anfrage gesendet. Erhöhen oder entfernen Sie das Limit unter Einstellungen → ARN Free AI oder warten Sie bis zum nächsten Monat."
+
+#: includes/arn-free-ai/class-arn-free-ai-vault.php:72
+msgid "This server cannot encrypt API keys (OpenSSL with AES-256-GCM is missing), so the key was not saved."
+msgstr "Dieser Server kann keine API-Schlüssel verschlüsseln (OpenSSL mit AES-256-GCM fehlt), daher wurde der Schlüssel nicht gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-vault.php:78
+msgid "A secure random value could not be created, so the key was not saved."
+msgstr "Es konnte kein sicherer Zufallswert erzeugt werden, daher wurde der Schlüssel nicht gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-vault.php:84
+#: includes/arn-free-ai/class-arn-free-ai-vault.php:90
+msgid "The API key could not be encrypted, so it was not saved."
+msgstr "Der API-Schlüssel konnte nicht verschlüsselt werden und wurde daher nicht gespeichert."
+
+#: includes/arn-free-ai/class-arn-free-ai-wordpress.php:32
+msgid "WordPress AI needs WordPress 7.0 or later. Update WordPress, or choose a direct provider under Settings → ARN Free AI."
+msgstr "WordPress AI erfordert WordPress 7.0 oder höher. Aktualisieren Sie WordPress oder wählen Sie unter Einstellungen → ARN Free AI einen direkten Anbieter."
+
+#: includes/arn-free-ai/class-arn-free-ai-wordpress.php:90
+msgid "WordPress AI has no connected provider that can answer this request. Connect one under Settings → Connectors, or choose a direct provider."
+msgstr "WordPress AI hat keinen verbundenen Anbieter, der diese Anfrage beantworten kann. Verbinden Sie einen unter Einstellungen → Connectors oder wählen Sie einen direkten Anbieter."
+
+#: includes/arn-free-ai/class-arn-free-ai-wordpress.php:110
+msgid "WordPress AI could not complete the request."
+msgstr "WordPress AI konnte die Anfrage nicht abschließen."
+
+#: includes/arn-free-ai/class-arn-free-ai-wordpress.php:114
+msgid "WordPress AI returned no text."
+msgstr "WordPress AI hat keinen Text zurückgegeben."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:431
+msgid "This plugin is not registered with ARN Free AI."
+msgstr "Dieses Plugin ist nicht bei ARN Free AI registriert."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:437
+msgid "AI is turned off for this plugin under Settings → ARN Free AI."
+msgstr "KI ist für dieses Plugin unter Einstellungen → ARN Free AI deaktiviert."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:530
+msgid "AI is not set up yet. Choose an engine under Settings → ARN Free AI."
+msgstr "KI ist noch nicht eingerichtet. Wählen Sie unter Einstellungen → ARN Free AI eine Engine aus."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:540
+msgid "AI is not set up yet. Choose a provider under Settings → ARN Free AI."
+msgstr "KI ist noch nicht eingerichtet. Wählen Sie unter Einstellungen → ARN Free AI einen Anbieter aus."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:548
+msgid "The AI provider chosen for images cannot read images. No image was sent. Choose an image provider under Settings → ARN Free AI."
+msgstr "Der für Bilder gewählte KI-Anbieter kann keine Bilder lesen. Es wurde kein Bild gesendet. Wählen Sie unter Einstellungen → ARN Free AI einen Bildanbieter aus."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:555
+msgid "Enter the model ID for the chosen provider under Settings → ARN Free AI."
+msgstr "Geben Sie unter Einstellungen → ARN Free AI die Modell-ID für den gewählten Anbieter ein."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:601
+msgid "The chosen provider has no usable API key. Enter it again under Settings → ARN Free AI."
+msgstr "Der gewählte Anbieter hat keinen verwendbaren API-Schlüssel. Geben Sie ihn unter Einstellungen → ARN Free AI erneut ein."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:606
+msgid "AI usage storage is not ready, so no request was sent. Open Settings → ARN Free AI once to finish the setup."
+msgstr "Der Speicher für die KI-Nutzung ist nicht bereit, daher wurde keine Anfrage gesendet. Öffnen Sie einmal Einstellungen → ARN Free AI, um die Einrichtung abzuschließen."
+
+#: includes/arn-free-ai/class-arn-free-ai.php:693
+msgid "Only one image can be sent in one AI request."
+msgstr "Pro KI-Anfrage kann nur ein Bild gesendet werden."
+
+#: includes/arn-free-ai/view-admin.php:20
+msgid "Text + Image"
+msgstr "Text + Bild"
+
+#: includes/arn-free-ai/view-admin.php:21
+msgid "Text only"
+msgstr "Nur Text"
+
+#: includes/arn-free-ai/view-admin.php:22
+msgid "Text + Image on some models"
+msgstr "Text + Bild bei einigen Modellen"
+
+#: includes/arn-free-ai/view-admin.php:25
+msgid "Key saved"
+msgstr "Schlüssel gespeichert"
+
+#: includes/arn-free-ai/view-admin.php:28
+msgid "Key cannot be read — enter it again"
+msgstr "Schlüssel kann nicht gelesen werden – bitte erneut eingeben"
+
+#: includes/arn-free-ai/view-admin.php:44
+#: includes/arn-free-ai/view-admin.php:513
+msgid "Connection tests"
+msgstr "Verbindungstests"
+
+#: includes/arn-free-ai/view-admin.php:45
+msgid "Imported from the plugin"
+msgstr "Aus dem Plugin importiert"
+
+#: includes/arn-free-ai/view-admin.php:46
+msgid "Other"
+msgstr "Sonstige"
+
+#: includes/arn-free-ai/view-admin.php:80
+#: includes/arn-free-ai/view-admin.php:578
+msgid "Tokens per month"
+msgstr "Tokens pro Monat"
+
+#: includes/arn-free-ai/view-admin.php:84
+#: includes/arn-free-ai/view-admin.php:581
+msgid "US dollars per month"
+msgstr "US-Dollar pro Monat"
+
+#: includes/arn-free-ai/view-admin.php:97
+msgid "Requests"
+msgstr "Anfragen"
+
+#: includes/arn-free-ai/view-admin.php:98
+#: includes/arn-free-ai/view-admin.php:785
+msgid "Failed"
+msgstr "Fehlgeschlagen"
+
+#: includes/arn-free-ai/view-admin.php:99
+msgid "Input tokens"
+msgstr "Eingabe-Tokens"
+
+#: includes/arn-free-ai/view-admin.php:100
+msgid "Output tokens"
+msgstr "Ausgabe-Tokens"
+
+#: includes/arn-free-ai/view-admin.php:101
+msgid "Cost"
+msgstr "Kosten"
+
+#: includes/arn-free-ai/view-admin.php:114
+msgid "(part estimated)"
+msgstr "(teilweise geschätzt)"
+
+#: includes/arn-free-ai/view-admin.php:137
+msgid "This site uses the AI connection of the network administrator."
+msgstr "Diese Website verwendet die KI-Verbindung des Netzwerk-Administrators."
+
+#: includes/arn-free-ai/view-admin.php:139
+msgid "Manage the network AI connection"
+msgstr "KI-Verbindung des Netzwerks verwalten"
+
+#: includes/arn-free-ai/view-admin.php:144
+msgid "One AI connection that you can give to chosen sites of this network. Those sites use it for their ARN Free plugins; their administrators see it read-only and never see the API keys. Other sites keep their own AI settings. Nothing is sent to ARN."
+msgstr "Eine KI-Verbindung, die Sie ausgewählten Websites dieses Netzwerks zur Verfügung stellen können. Diese Websites verwenden sie für ihre ARN-Free-Plugins; ihre Administratoren sehen sie schreibgeschützt und sehen die API-Schlüssel nie. Andere Websites behalten ihre eigenen KI-Einstellungen. Es wird nichts an ARN gesendet."
+
+#: includes/arn-free-ai/view-admin.php:146
+msgid "One AI connection for the ARN Free plugins on this site. Requests go only to the AI provider you choose here, with your own API key. Nothing is sent to ARN."
+msgstr "Eine KI-Verbindung für die ARN-Free-Plugins auf dieser Website. Anfragen gehen nur an den hier gewählten KI-Anbieter, mit Ihrem eigenen API-Schlüssel. Es wird nichts an ARN gesendet."
+
+#: includes/arn-free-ai/view-admin.php:155
+msgid "This server cannot encrypt API keys (OpenSSL with AES-256-GCM is missing), so keys cannot be saved here. Put the key in wp-config.php instead, for example define( 'ARNSMART_FREE_AI_OPENAI_KEY', '…' );"
+msgstr "Dieser Server kann API-Schlüssel nicht verschlüsseln (OpenSSL mit AES-256-GCM fehlt), daher können Schlüssel hier nicht gespeichert werden. Tragen Sie den Schlüssel stattdessen in wp-config.php ein, zum Beispiel define( 'ARNSMART_FREE_AI_OPENAI_KEY', '…' );"
+
+#. translators: 1: plugin name, 2: provider names.
+#: includes/arn-free-ai/view-admin.php:170
+#, php-format
+msgid "%1$s had its own API key for %2$s, but ARN Free AI already had a different key saved, so the saved key was kept. The plugin still stores its old key. If you want to use that key, enter it below and save. Then remove the old settings of the plugin."
+msgstr "%1$s hatte einen eigenen API-Schlüssel für %2$s, aber in ARN Free AI war bereits ein anderer Schlüssel gespeichert, daher wurde der gespeicherte Schlüssel beibehalten. Das Plugin speichert weiterhin seinen alten Schlüssel. Wenn Sie diesen Schlüssel verwenden möchten, geben Sie ihn unten ein und speichern Sie. Entfernen Sie anschließend die alten Einstellungen des Plugins."
+
+#: includes/arn-free-ai/view-admin.php:189
+msgid "Remove the old settings of the plugin"
+msgstr "Alte Einstellungen des Plugins entfernen"
+
+#. translators: %s: plugin name.
+#: includes/arn-free-ai/view-admin.php:197
+#, php-format
+msgid "Moving the old AI settings of %s is not finished yet. It continues when you open another admin page."
+msgstr "Die Übernahme der alten KI-Einstellungen von %s ist noch nicht abgeschlossen. Sie wird fortgesetzt, wenn Sie eine andere Admin-Seite öffnen."
+
+#. translators: 1: old constant name, 2: new constant name.
+#: includes/arn-free-ai/view-admin.php:207
+#, php-format
+msgid "wp-config.php still defines %1$s. ARN Free AI does not read it. Rename it to %2$s, or remove the line and save the key below."
+msgstr "wp-config.php definiert noch %1$s. ARN Free AI liest diese Konstante nicht. Benennen Sie sie in %2$s um oder entfernen Sie die Zeile und speichern Sie den Schlüssel unten."
+
+#: includes/arn-free-ai/view-admin.php:222
+msgid "Sharing"
+msgstr "Freigabe"
+
+#: includes/arn-free-ai/view-admin.php:226
+msgid "Share this AI connection with the sites ticked below"
+msgstr "Diese KI-Verbindung mit den unten ausgewählten Websites teilen"
+
+#: includes/arn-free-ai/view-admin.php:230
+msgid "Sites"
+msgstr "Websites"
+
+#: includes/arn-free-ai/view-admin.php:238
+msgid "Only ticked sites use this connection, and only while sharing is on. Their own AI settings are kept and used again when they leave the list. Monthly limits apply to each site's own usage."
+msgstr "Nur ausgewählte Websites verwenden diese Verbindung, und nur solange die Freigabe aktiviert ist. Ihre eigenen KI-Einstellungen bleiben erhalten und werden wieder verwendet, sobald sie aus der Liste entfernt werden. Monatliche Limits gelten für die eigene Nutzung jeder Website."
+
+#: includes/arn-free-ai/view-admin.php:245
+msgid "WordPress AI"
+msgstr "WordPress AI"
+
+#: includes/arn-free-ai/view-admin.php:246
+msgid "Direct provider"
+msgstr "Direkter Anbieter"
+
+#: includes/arn-free-ai/view-admin.php:247
+#: includes/arn-free-health/class-arn-free-server-check.php:97
+#: includes/arn-free-health/class-arn-free-server-check.php:100
+msgid "Off"
+msgstr "Aus"
+
+#: includes/arn-free-ai/view-admin.php:248
+msgid "Not set up yet"
+msgstr "Noch nicht eingerichtet"
+
+#: includes/arn-free-ai/view-admin.php:260
+msgid "Key managed by the network"
+msgstr "Schlüssel vom Netzwerk verwaltet"
+
+#: includes/arn-free-ai/view-admin.php:262
+msgid "None chosen"
+msgstr "Keiner ausgewählt"
+
+#: includes/arn-free-ai/view-admin.php:273
+#: includes/arn-free-ai/view-admin.php:309
+msgid "Connection"
+msgstr "Verbindung"
+
+#: includes/arn-free-ai/view-admin.php:277
+#: includes/arn-free-ai/view-admin.php:311
+msgid "AI engine"
+msgstr "KI-Engine"
+
+#: includes/arn-free-ai/view-admin.php:282
+msgid "Provider"
+msgstr "Anbieter"
+
+#: includes/arn-free-ai/view-admin.php:283
+msgid "The provider connected under Settings → Connectors of this site"
+msgstr "Der unter Einstellungen → Connectors dieser Website verbundene Anbieter"
+
+#: includes/arn-free-ai/view-admin.php:287
+#: includes/arn-free-ai/view-admin.php:343
+msgid "Provider for text"
+msgstr "Anbieter für Text"
+
+#: includes/arn-free-ai/view-admin.php:291
+#: includes/arn-free-ai/view-admin.php:352
+msgid "Provider for images"
+msgstr "Anbieter für Bilder"
+
+#: includes/arn-free-ai/view-admin.php:294
+#: includes/arn-free-ai/view-admin.php:354
+msgid "Same as text"
+msgstr "Wie für Text"
+
+#: includes/arn-free-ai/view-admin.php:315
+msgid "WordPress AI — use the provider connected under Settings → Connectors"
+msgstr "WordPress AI – den unter Einstellungen → Connectors verbundenen Anbieter verwenden"
+
+#: includes/arn-free-ai/view-admin.php:317
+msgid "(recommended)"
+msgstr "(empfohlen)"
+
+#: includes/arn-free-ai/view-admin.php:319
+msgid "(needs WordPress 7.0 or later)"
+msgstr "(erfordert WordPress 7.0 oder höher)"
+
+#: includes/arn-free-ai/view-admin.php:324
+msgid "Direct provider — use your own API key with one of the providers below"
+msgstr "Direkter Anbieter – Ihren eigenen API-Schlüssel mit einem der unten stehenden Anbieter verwenden"
+
+#: includes/arn-free-ai/view-admin.php:325
+msgid "(optional)"
+msgstr "(optional)"
+
+#: includes/arn-free-ai/view-admin.php:329
+msgid "Off — no AI requests are sent"
+msgstr "Aus – es werden keine KI-Anfragen gesendet"
+
+#: includes/arn-free-ai/view-admin.php:334
+msgid "WordPress keeps the provider key under Settings → Connectors; ARN Free AI does not ask for it or store it. Usage is counted here from what WordPress reports."
+msgstr "WordPress verwaltet den Anbieterschlüssel unter Einstellungen → Connectors; ARN Free AI fragt ihn weder ab noch speichert es ihn. Die Nutzung wird hier anhand der Angaben von WordPress gezählt."
+
+#: includes/arn-free-ai/view-admin.php:336
+#: includes/arn-free-ai/view-admin.php:429
+msgid "Test connection"
+msgstr "Verbindung testen"
+
+#: includes/arn-free-ai/view-admin.php:345
+msgid "Choose a provider"
+msgstr "Anbieter auswählen"
+
+#: includes/arn-free-ai/view-admin.php:361
+msgid "Used by features that look at pictures, such as alt text. Each provider keeps its own key and model."
+msgstr "Wird von Funktionen verwendet, die Bilder auswerten, z. B. Alternativtext. Jeder Anbieter behält seinen eigenen Schlüssel und sein eigenes Modell."
+
+#: includes/arn-free-ai/view-admin.php:379
+msgid "API key"
+msgstr "API-Schlüssel"
+
+#: includes/arn-free-ai/view-admin.php:381
+msgid "Leave empty to keep the saved key."
+msgstr "Leer lassen, um den gespeicherten Schlüssel zu behalten."
+
+#: includes/arn-free-ai/view-admin.php:383
+msgid "Where do I get a key?"
+msgstr "Wo erhalte ich einen Schlüssel?"
+
+#: includes/arn-free-ai/view-admin.php:389
+msgid "Endpoint"
+msgstr "Endpunkt"
+
+#: includes/arn-free-ai/view-admin.php:391
+msgid "The full HTTPS chat-completions address of your service."
+msgstr "Die vollständige HTTPS-Chat-Completions-Adresse Ihres Dienstes."
+
+#: includes/arn-free-ai/view-admin.php:404
+msgid "Model ID"
+msgstr "Modell-ID"
+
+#: includes/arn-free-ai/view-admin.php:407
+msgid "Model names change often: click \"Load models\" to see the ones your key can use."
+msgstr "Modellnamen ändern sich häufig: Klicken Sie auf „Modelle laden“, um die für Ihren Schlüssel verfügbaren Modelle anzuzeigen."
+
+#: includes/arn-free-ai/view-admin.php:412
+msgid "Image model ID (optional)"
+msgstr "Bildmodell-ID (optional)"
+
+#: includes/arn-free-ai/view-admin.php:414
+msgid "Leave empty to use the model above for images too."
+msgstr "Leer lassen, um das obige Modell auch für Bilder zu verwenden."
+
+#: includes/arn-free-ai/view-admin.php:422
+msgid "The image model I entered can read images"
+msgstr "Das eingegebene Bildmodell kann Bilder lesen"
+
+#: includes/arn-free-ai/view-admin.php:428
+msgid "Load models"
+msgstr "Modelle laden"
+
+#: includes/arn-free-ai/view-admin.php:431
+msgid "Remove saved key"
+msgstr "Gespeicherten Schlüssel entfernen"
+
+#: includes/arn-free-ai/view-admin.php:442
+msgid "Prices"
+msgstr "Preise"
+
+#: includes/arn-free-ai/view-admin.php:444
+msgid "Set by the network administrator (US dollars per 1 million tokens). The cost of this site's usage is estimated from them."
+msgstr "Vom Netzwerk-Administrator festgelegt (US-Dollar pro 1 Million Tokens). Die Kosten der Nutzung dieser Website werden anhand dieser Preise geschätzt."
+
+#: includes/arn-free-ai/view-admin.php:446
+msgid "Optional. Copy the price of each model from the provider's pricing page (US dollars per 1 million tokens). Without a price, usage shows tokens only. 0 means free."
+msgstr "Optional. Übernehmen Sie den Preis jedes Modells von der Preisseite des Anbieters (US-Dollar pro 1 Million Tokens). Ohne Preis zeigt die Nutzung nur Tokens an. 0 bedeutet kostenlos."
+
+#: includes/arn-free-ai/view-admin.php:452
+msgid "Provider and model"
+msgstr "Anbieter und Modell"
+
+#: includes/arn-free-ai/view-admin.php:453
+msgid "Input $ per 1M tokens"
+msgstr "Eingabe-$ pro 1 Mio. Tokens"
+
+#: includes/arn-free-ai/view-admin.php:454
+msgid "Output $ per 1M tokens"
+msgstr "Ausgabe-$ pro 1 Mio. Tokens"
+
+#: includes/arn-free-ai/view-admin.php:466
+msgid "Input price"
+msgstr "Eingabepreis"
+
+#: includes/arn-free-ai/view-admin.php:467
+msgid "Output price"
+msgstr "Ausgabepreis"
+
+#: includes/arn-free-ai/view-admin.php:474
+msgid "The network administrator has entered no prices."
+msgstr "Der Netzwerk-Administrator hat keine Preise eingegeben."
+
+#: includes/arn-free-ai/view-admin.php:476
+msgid "Models appear here after you enter a model ID and save, or after the first requests."
+msgstr "Modelle erscheinen hier, nachdem Sie eine Modell-ID eingegeben und gespeichert haben, oder nach den ersten Anfragen."
+
+#: includes/arn-free-ai/view-admin.php:482
+#: includes/arn-free-ai/view-admin.php:574
+msgid "Monthly limit"
+msgstr "Monatliches Limit"
+
+#: includes/arn-free-ai/view-admin.php:483
+msgid "Optional. Each site that uses this connection gets this limit for its own usage of the month: when either limit is reached on a site, that site sends no new AI request until next month. Requests sent at the same moment can go slightly over. Leave empty for no limit."
+msgstr "Optional. Jede Website, die diese Verbindung verwendet, erhält dieses Limit für ihre eigene Nutzung im Monat: Sobald auf einer Website eines der Limits erreicht ist, sendet diese Website bis zum nächsten Monat keine neue KI-Anfrage. Gleichzeitig gesendete Anfragen können das Limit leicht überschreiten. Leer lassen für kein Limit."
+
+#: includes/arn-free-ai/view-admin.php:493
+msgid "Usage and limits"
+msgstr "Nutzung und Limits"
+
+#: includes/arn-free-ai/view-admin.php:494
+msgid "Counted from every request the ARN Free plugins send. Token numbers come from the provider; when it reports none they are estimated from the text length. Cost is an estimate from the prices above; your provider bill is the final word."
+msgstr "Gezählt werden alle Anfragen, die die ARN Free-Plugins senden. Die Token-Zahlen stammen vom Anbieter; meldet er keine, werden sie anhand der Textlänge geschätzt. Die Kosten sind eine Schätzung auf Basis der obigen Preise; maßgeblich ist die Rechnung Ihres Anbieters."
+
+#: includes/arn-free-ai/view-admin.php:496
+msgid "Requests this month"
+msgstr "Anfragen in diesem Monat"
+
+#: includes/arn-free-ai/view-admin.php:497
+msgid "Tokens this month"
+msgstr "Tokens in diesem Monat"
+
+#: includes/arn-free-ai/view-admin.php:498
+msgid "Cost this month"
+msgstr "Kosten in diesem Monat"
+
+#: includes/arn-free-ai/view-admin.php:499
+msgid "Failed this month"
+msgstr "Fehlgeschlagen in diesem Monat"
+
+#: includes/arn-free-ai/view-admin.php:502
+msgid "The monthly limit is reached: AI requests are paused until next month (connection tests still work)."
+msgstr "Das monatliche Limit ist erreicht: KI-Anfragen sind bis zum nächsten Monat pausiert (Verbindungstests funktionieren weiterhin)."
+
+#: includes/arn-free-ai/view-admin.php:510
+msgid "This month by plugin"
+msgstr "Dieser Monat nach Plugin"
+
+#: includes/arn-free-ai/view-admin.php:520
+msgid "This month by feature"
+msgstr "Dieser Monat nach Funktion"
+
+#: includes/arn-free-ai/view-admin.php:526
+msgid "This month by model"
+msgstr "Dieser Monat nach Modell"
+
+#: includes/arn-free-ai/view-admin.php:561
+msgid "Last 12 months"
+msgstr "Letzte 12 Monate"
+
+#: includes/arn-free-ai/view-admin.php:572
+msgid "* Some requests in this row had no price, so the cost covers only part of them."
+msgstr "* Für einige Anfragen in dieser Zeile gab es keinen Preis, daher decken die Kosten nur einen Teil davon ab."
+
+#: includes/arn-free-ai/view-admin.php:576
+msgid "Set by the network administrator; it applies to this site's own usage of the month."
+msgstr "Vom Netzwerk-Administrator festgelegt; es gilt für die eigene Nutzung dieser Website im Monat."
+
+#: includes/arn-free-ai/view-admin.php:579
+#: includes/arn-free-ai/view-admin.php:582
+msgid "No limit"
+msgstr "Kein Limit"
+
+#: includes/arn-free-ai/view-admin.php:585
+msgid "Optional. When either limit is reached, no new AI request is sent until next month; connection tests still work. Requests sent at the same moment can go slightly over. Leave empty for no limit."
+msgstr "Optional. Sobald eines der Limits erreicht ist, wird bis zum nächsten Monat keine neue KI-Anfrage gesendet; Verbindungstests funktionieren weiterhin. Gleichzeitig gesendete Anfragen können das Limit leicht überschreiten. Leer lassen für kein Limit."
+
+#: includes/arn-free-ai/view-admin.php:590
+msgid "Clear usage history"
+msgstr "Nutzungsverlauf löschen"
+
+#: includes/arn-free-ai/view-admin.php:597
+msgid "Plugins"
+msgstr "Plugins"
+
+#: includes/arn-free-ai/view-admin.php:602
+msgid "Plugin"
+msgstr "Plugin"
+
+#: includes/arn-free-ai/view-admin.php:603
+msgid "Version"
+msgstr "Version"
+
+#: includes/arn-free-ai/view-admin.php:604
+msgid "AI allowed"
+msgstr "KI erlaubt"
+
+#. translators: 1: module version, 2: plugin folder name.
+#: includes/arn-free-ai/view-admin.php:627
+#, php-format
+msgid "ARN Free AI %1$s is running from the \"%2$s\" plugin. When several ARN Free plugins are installed, the newest copy runs."
+msgstr "ARN Free AI %1$s wird aus dem Plugin „%2$s“ ausgeführt. Wenn mehrere ARN Free-Plugins installiert sind, wird die neueste Kopie ausgeführt."
+
+#: includes/arn-free-ai/view-admin.php:639
+msgid "AI agents"
+msgstr "KI-Agenten"
+
+#: includes/arn-free-ai/view-admin.php:640
+msgid "Let AI agents (MCP clients and tools that use the WordPress Abilities API) use the abilities of your ARN Free plugins. An agent connects as a WordPress user, usually with an application password, and every ability runs with that user's permissions. Agents can read and create drafts or pending changes; publishing and applying changes stay with a person in wp-admin. Nothing is sent to ARN."
+msgstr "Erlauben Sie KI-Agenten (MCP-Clients und Werkzeugen, die die WordPress Abilities API nutzen), die Fähigkeiten Ihrer ARN-Free-Plugins zu verwenden. Ein Agent verbindet sich als WordPress-Benutzer, meist mit einem Anwendungspasswort, und jede Fähigkeit läuft mit den Berechtigungen dieses Benutzers. Agenten können lesen und Entwürfe oder ausstehende Änderungen erstellen; Veröffentlichen und Anwenden von Änderungen bleiben bei einer Person in wp-admin. Es wird nichts an ARN gesendet."
+
+#: includes/arn-free-ai/view-admin.php:642
+msgid "AI agent abilities need WordPress 6.9 or later."
+msgstr "KI-Agenten-Fähigkeiten erfordern WordPress 6.9 oder neuer."
+
+#: includes/arn-free-ai/view-admin.php:649
+msgid "reads"
+msgstr "liest"
+
+#: includes/arn-free-ai/view-admin.php:650
+msgid "creates drafts"
+msgstr "erstellt Entwürfe"
+
+#: includes/arn-free-ai/view-admin.php:651
+msgid "creates pending changes"
+msgstr "erstellt ausstehende Änderungen"
+
+#: includes/arn-free-ai/view-admin.php:657
+msgid "WordPress"
+msgstr "WordPress"
+
+#. translators: %s: WordPress version.
+#: includes/arn-free-ai/view-admin.php:661
+#, php-format
+msgid "Abilities API available (WordPress %s)."
+msgstr "Abilities API verfügbar (WordPress %s)."
+
+#: includes/arn-free-ai/view-admin.php:666
+msgid "MCP Adapter"
+msgstr "MCP Adapter"
+
+#: includes/arn-free-ai/view-admin.php:669
+msgid "Active. Default MCP server address:"
+msgstr "Aktiv. Standardadresse des MCP-Servers:"
+
+#: includes/arn-free-ai/view-admin.php:672
+msgid "MCP Adapter is not active. To show the abilities to MCP clients, install the official MCP Adapter plugin."
+msgstr "MCP Adapter ist nicht aktiv. Um die Fähigkeiten MCP-Clients anzuzeigen, installieren Sie das offizielle Plugin MCP Adapter."
+
+#: includes/arn-free-ai/view-admin.php:673
+msgid "MCP Adapter on WordPress.org"
+msgstr "MCP Adapter auf WordPress.org"
+
+#: includes/arn-free-ai/view-admin.php:676
+msgid "Abilities REST address:"
+msgstr "REST-Adresse der Abilities:"
+
+#: includes/arn-free-ai/view-admin.php:681
+msgid "Application passwords"
+msgstr "Anwendungspasswörter"
+
+#: includes/arn-free-ai/view-admin.php:684
+msgid "Create an application password for the WordPress user the agent connects as"
+msgstr "Ein Anwendungspasswort für den WordPress-Benutzer erstellen, als der sich der Agent verbindet"
+
+#: includes/arn-free-ai/view-admin.php:686
+msgid "Application passwords are not available on this site."
+msgstr "Anwendungspasswörter sind auf dieser Website nicht verfügbar."
+
+#: includes/arn-free-ai/view-admin.php:693
+msgid "Other code on this site can answer ability calls before they run (the wp_pre_execute_ability filter). Calls answered that way never reach ARN Free AI and are not in the log below."
+msgstr "Anderer Code auf dieser Website kann Fähigkeitsaufrufe beantworten, bevor sie ausgeführt werden (der Filter wp_pre_execute_ability). So beantwortete Aufrufe erreichen ARN Free AI nie und stehen nicht im Protokoll unten."
+
+#: includes/arn-free-ai/view-admin.php:703
+msgid "Allow AI agents on this site"
+msgstr "KI-Agenten auf dieser Website erlauben"
+
+#: includes/arn-free-ai/view-admin.php:706
+msgid "Only the families ticked below are offered to agents, and only while this box is ticked. Unticked abilities are not registered with WordPress at all."
+msgstr "Agenten werden nur die unten angehakten Familien angeboten, und nur solange dieses Kästchen angehakt ist. Nicht angehakte Fähigkeiten werden überhaupt nicht bei WordPress registriert."
+
+#: includes/arn-free-ai/view-admin.php:745
+msgid "Abilities that were refused and are never registered:"
+msgstr "Abgelehnte Fähigkeiten, die nie registriert werden:"
+
+#: includes/arn-free-ai/view-admin.php:753
+msgid "Review and apply pending changes"
+msgstr "Ausstehende Änderungen prüfen und anwenden"
+
+#: includes/arn-free-ai/view-admin.php:759
+msgid "Hourly limits"
+msgstr "Stündliche Limits"
+
+#: includes/arn-free-ai/view-admin.php:760
+msgid "Calls over a limit are refused until the oldest call of the last hour is an hour old. Refused calls count for the user who sends them."
+msgstr "Aufrufe über einem Limit werden abgelehnt, bis der älteste Aufruf der letzten Stunde eine Stunde alt ist. Abgelehnte Aufrufe zählen für den Benutzer, der sie sendet."
+
+#: includes/arn-free-ai/view-admin.php:763
+msgid "Reading calls per user"
+msgstr "Leseaufrufe pro Benutzer"
+
+#: includes/arn-free-ai/view-admin.php:767
+msgid "Draft and pending change calls per user"
+msgstr "Entwurfs- und Änderungsaufrufe pro Benutzer"
+
+#: includes/arn-free-ai/view-admin.php:771
+msgid "All calls on this site"
+msgstr "Alle Aufrufe auf dieser Website"
+
+#: includes/arn-free-ai/view-admin.php:776
+msgid "Save AI agent settings"
+msgstr "KI-Agenten-Einstellungen speichern"
+
+#: includes/arn-free-ai/view-admin.php:781
+msgid "Done"
+msgstr "Erledigt"
+
+#: includes/arn-free-ai/view-admin.php:782
+msgid "Refused"
+msgstr "Abgelehnt"
+
+#: includes/arn-free-ai/view-admin.php:783
+msgid "Invalid"
+msgstr "Ungültig"
+
+#: includes/arn-free-ai/view-admin.php:784
+msgid "Over the limit"
+msgstr "Über dem Limit"
+
+#: includes/arn-free-ai/view-admin.php:795
+msgid "Recent calls"
+msgstr "Letzte Aufrufe"
+
+#: includes/arn-free-ai/view-admin.php:796
+msgid "The last 50 calls, kept for 30 days. The log holds no input, output or content: only who called which ability, how, the result and the objects or pending change it reported."
+msgstr "Die letzten 50 Aufrufe, 30 Tage aufbewahrt. Das Protokoll enthält keine Eingaben, Ausgaben oder Inhalte: nur wer welche Fähigkeit wie aufgerufen hat, das Ergebnis und die gemeldeten Objekte oder die ausstehende Änderung."
+
+#: includes/arn-free-ai/view-admin.php:803
+msgid "User"
+msgstr "Benutzer"
+
+#: includes/arn-free-ai/view-admin.php:806
+msgid "Objects"
+msgstr "Objekte"
+
+#: includes/arn-free-ai/view-admin.php:820
+msgid "application password"
+msgstr "Anwendungspasswort"
+
+#: includes/arn-free-ai/view-admin.php:836
+msgid "No calls yet."
+msgstr "Noch keine Aufrufe."
+
+#: includes/arn-free-ai/view-admin.php:843
+msgid "Waiting for review"
+msgstr "Wartet auf Prüfung"
+
+#: includes/arn-free-ai/view-admin.php:844
+msgid "Applied"
+msgstr "Angewendet"
+
+#: includes/arn-free-ai/view-admin.php:845
+msgid "Outdated"
+msgstr "Veraltet"
+
+#: includes/arn-free-ai/view-admin.php:846
+msgid "Expired"
+msgstr "Abgelaufen"
+
+#: includes/arn-free-ai/view-admin.php:847
+msgid "Undone"
+msgstr "Rückgängig gemacht"
+
+#: includes/arn-free-ai/view-admin.php:848
+msgid "Partly undone"
+msgstr "Teilweise rückgängig gemacht"
+
+#: includes/arn-free-ai/view-admin.php:851
+msgid "Agent changes"
+msgstr "Agenten-Änderungen"
+
+#: includes/arn-free-ai/view-admin.php:852
+msgid "Settings changes that agents planned. Nothing changes until a person applies it here. An applied change can be undone for the settings that were not changed again since. Pending changes expire after 7 days; changes are kept for 30 days."
+msgstr "Von Agenten geplante Änderungen an Einstellungen. Nichts ändert sich, bis eine Person sie hier anwendet. Eine angewendete Änderung kann für die Einstellungen rückgängig gemacht werden, die seitdem nicht erneut geändert wurden. Ausstehende Änderungen laufen nach 7 Tagen ab; Änderungen werden 30 Tage aufbewahrt."
+
+#. translators: 1: target, 2: user, 3: UTC time.
+#: includes/arn-free-ai/view-admin.php:869
+#, php-format
+msgid "Target: %1$s. Planned by: %2$s. Expires: %3$s UTC."
+msgstr "Ziel: %1$s. Geplant von: %2$s. Läuft ab: %3$s UTC."
+
+#: includes/arn-free-ai/view-admin.php:880
+msgid "Setting"
+msgstr "Einstellung"
+
+#: includes/arn-free-ai/view-admin.php:881
+msgid "Before"
+msgstr "Davor"
+
+#: includes/arn-free-ai/view-admin.php:882
+msgid "Planned"
+msgstr "Geplant"
+
+#: includes/arn-free-ai/view-admin.php:896
+msgid "Kept because they were changed again:"
+msgstr "Beibehalten, weil sie erneut geändert wurden:"
+
+#: includes/arn-free-ai/view-admin.php:899
+msgid "Preview"
+msgstr "Vorschau"
+
+#: includes/arn-free-ai/view-admin.php:903
+msgid "Apply this change"
+msgstr "Diese Änderung anwenden"
+
+#: includes/arn-free-ai/view-admin.php:904
+msgid "Undo this change"
+msgstr "Diese Änderung rückgängig machen"
+
+#: includes/arn-free-ai/view-admin.php:919
+msgid "No agent changes yet."
+msgstr "Noch keine Agenten-Änderungen."
+
+#: includes/arn-free-ai/view-admin.php:927
+#: includes/arn-free-ai/view-admin.php:937
+msgid "Delete network AI settings"
+msgstr "KI-Einstellungen des Netzwerks löschen"
+
+#: includes/arn-free-ai/view-admin.php:934
+msgid "Delete the network AI connection, its saved keys and the network key. The sites keep their own AI settings and use them again."
+msgstr "Die KI-Verbindung des Netzwerks, ihre gespeicherten Schlüssel und den Netzwerkschlüssel löschen. Die Websites behalten ihre eigenen KI-Einstellungen und verwenden sie wieder."
+
+#: includes/arn-free-ai/view-admin.php:942
+msgid "Delete all data"
+msgstr "Alle Daten löschen"
+
+#: includes/arn-free-ai/view-admin.php:949
+msgid "Delete every ARN Free AI setting, saved key and usage row on this site."
+msgstr "Alle ARN Free AI-Einstellungen, gespeicherten Schlüssel und Nutzungseinträge auf dieser Website löschen."
+
+#: includes/arn-free-ai/view-admin.php:952
+msgid "Delete all ARN Free AI data"
+msgstr "Alle ARN Free AI-Daten löschen"
+
+#: includes/arn-free-health/class-arn-free-server-check.php:52
+msgid "Server settings for ARN Smart plugins"
+msgstr "Servereinstellungen für ARN Smart-Plugins"
+
+#. translators: 1: a server setting, such as "memory_limit"; 2: its value now; 3: the minimum value.
+#: includes/arn-free-health/class-arn-free-server-check.php:63
+#, php-format
+msgid "%1$s is %2$s; at least %3$s is needed."
+msgstr "%1$s ist %2$s; mindestens %3$s ist erforderlich."
+
+#: includes/arn-free-health/class-arn-free-server-check.php:66
+msgid "The server settings meet the ARN Smart minimum"
+msgstr "Die Servereinstellungen erfüllen das ARN Smart-Minimum"
+
+#: includes/arn-free-health/class-arn-free-server-check.php:66
+msgid "Some server settings are below the ARN Smart minimum"
+msgstr "Einige Servereinstellungen liegen unter dem ARN Smart-Minimum"
+
+#: includes/arn-free-health/class-arn-free-server-check.php:68
+msgid "Performance"
+msgstr "Performance"
+
+#: includes/arn-free-health/class-arn-free-server-check.php:69
+msgid "Page builders, shops and the ARN Smart plugins need enough memory, upload size and time; below these values pages build slowly and large uploads fail."
+msgstr "Page Builder, Shops und die ARN Smart-Plugins benötigen ausreichend Speicher, Upload-Größe und Zeit; unter diesen Werten werden Seiten langsam aufgebaut und große Uploads schlagen fehl."
+
+#: includes/arn-free-health/class-arn-free-server-check.php:75
+msgid "Your hosting control panel or your host can raise these values."
+msgstr "Ihr Hosting-Control-Panel oder Ihr Hoster kann diese Werte erhöhen."
+
+#: includes/arn-free-health/class-arn-free-server-check.php:90
+msgid "PHP version"
+msgstr "PHP-Version"
+
+#: includes/arn-free-health/class-arn-free-server-check.php:94
+msgid "Database"
+msgstr "Datenbank"
+
+#: includes/arn-free-health/class-arn-free-server-check.php:97
+#: includes/arn-free-health/class-arn-free-server-check.php:100
+msgid "On"
+msgstr "An"
+
+#: includes/provider.php:12
+msgid "Consent to the external AI service in the AI settings first."
+msgstr "Stimmen Sie zuerst in den KI-Einstellungen dem externen KI-Dienst zu."
+
+#. translators: %s: error message from ARN Free AI or the AI provider.
+#: includes/provider.php:49
+#, php-format
+msgid "The AI request failed. %s Completed stages are kept."
+msgstr "Die KI-Anfrage ist fehlgeschlagen. %s Abgeschlossene Phasen bleiben erhalten."
+
+#: includes/provider.php:55
+msgid "The AI response was incomplete or refused; partial output was not saved."
+msgstr "Die KI-Antwort war unvollständig oder wurde verweigert; Teilausgaben wurden nicht gespeichert."
+
+#: includes/provider.php:61
+msgid "The AI response is not a valid JSON object."
+msgstr "Die KI-Antwort ist kein gültiges JSON-Objekt."
+
+#: includes/settings.php:33
+msgid "The settings form has a malformed field. Nothing was changed."
+msgstr "Das Einstellungsformular enthält ein fehlerhaftes Feld. Es wurde nichts geändert."
+
+#: includes/workflow.php:51
+msgid "A text field is invalid or too long."
+msgstr "Ein Textfeld ist ungültig oder zu lang."
+
+#: includes/workflow.php:100
+msgid "The section content is invalid or too long."
+msgstr "Der Abschnittsinhalt ist ungültig oder zu lang."
+
+#: includes/workflow.php:135
+msgid "Topic and content language are required."
+msgstr "Thema und Inhaltssprache sind erforderlich."
+
+#: includes/workflow.php:140
+msgid "Set up AI under Settings → ARN Free AI and consent to the external service in the AI settings first."
+msgstr "Richten Sie zuerst KI unter Einstellungen → ARN Free AI ein und stimmen Sie in den KI-Einstellungen dem externen Dienst zu."
+
+#: includes/workflow.php:163
+msgid "The workspace could not be saved."
+msgstr "Der Arbeitsbereich konnte nicht gespeichert werden."
+
+#: includes/workflow.php:179
+msgid "The workspace record is corrupted."
+msgstr "Der Arbeitsbereich-Eintrag ist beschädigt."
+
+#: includes/workflow.php:206
+msgid "Another action is running in this workspace. Try again shortly."
+msgstr "In diesem Arbeitsbereich läuft bereits eine andere Aktion. Versuchen Sie es in Kürze erneut."
+
+#: includes/workflow.php:213
+msgid "Select the confirmation checkbox to delete the workspace record."
+msgstr "Aktivieren Sie das Bestätigungskontrollkästchen, um den Arbeitsbereich-Eintrag zu löschen."
+
+#: includes/workflow.php:216
+msgid "The workspace record could not be deleted."
+msgstr "Der Arbeitsbereich-Eintrag konnte nicht gelöscht werden."
+
+#: includes/workflow.php:230
+msgid "Wait a few seconds before sending another AI request."
+msgstr "Warten Sie einige Sekunden, bevor Sie eine weitere KI-Anfrage senden."
+
+#: includes/workflow.php:238
+msgid "The action lock expired; the workspace record was not changed."
+msgstr "Die Aktionssperre ist abgelaufen; der Arbeitsbereich-Eintrag wurde nicht geändert."
+
+#: includes/workflow.php:261
+msgid "The text was changed in another tab or by another administrator after this page was opened. Your changes were not saved; reload the page and make them again."
+msgstr "Der Text wurde nach dem Öffnen dieser Seite in einem anderen Tab oder von einem anderen Administrator geändert. Ihre Änderungen wurden nicht gespeichert; laden Sie die Seite neu und nehmen Sie sie erneut vor."
+
+#: includes/workflow.php:289
+msgid "Title and introduction cannot be empty."
+msgstr "Titel und Einleitung dürfen nicht leer sein."
+
+#: includes/workflow.php:294
+msgid "The number of sections cannot be changed."
+msgstr "Die Anzahl der Abschnitte kann nicht geändert werden."
+
+#: includes/workflow.php:299
+msgid "A section cannot be empty."
+msgstr "Ein Abschnitt darf nicht leer sein."
+
+#: includes/workflow.php:361
+msgid "The research response is missing required fields."
+msgstr "In der Recherche-Antwort fehlen erforderliche Felder."
+
+#: includes/workflow.php:336
+#: includes/workflow.php:377
+msgid "The plan must contain 2 to 8 sections."
+msgstr "Der Plan muss 2 bis 8 Abschnitte enthalten."
+
+#: includes/workflow.php:316
+#: includes/workflow.php:387
+msgid "The section plan is invalid."
+msgstr "Der Abschnittsplan ist ungültig."
+
+#: includes/workflow.php:328
+#: includes/workflow.php:393
+msgid "A section heading or brief is missing."
+msgstr "Eine Abschnittsüberschrift oder -beschreibung fehlt."
+
+#: includes/workflow.php:401
+msgid "The plan title or introduction is missing."
+msgstr "Der Titel oder die Einleitung des Plans fehlt."
+
+#: includes/workflow.php:409
+msgid "No section is left to write."
+msgstr "Es ist kein Abschnitt mehr zu schreiben."
+
+#: includes/workflow.php:426
+msgid "The section response is empty."
+msgstr "Die Abschnittsantwort ist leer."
+
+#: includes/workflow.php:268
+#: includes/workflow.php:282
+#: includes/workflow.php:434
+msgid "This action is not available at this stage."
+msgstr "Diese Aktion ist in dieser Phase nicht verfügbar."
+
+#: includes/workflow.php:447
+msgid "Incomplete content cannot be saved as a draft."
+msgstr "Unvollständige Inhalte können nicht als Entwurf gespeichert werden."
+
+#: includes/workflow.php:470
+msgid "The previous draft was deleted or is no longer a draft. The plugin does not change this post."
+msgstr "Der vorherige Entwurf wurde gelöscht oder ist kein Entwurf mehr. Das Plugin ändert diesen Beitrag nicht."
+
+#: includes/workflow.php:490
+msgid "The WordPress draft could not be saved."
+msgstr "Der WordPress-Entwurf konnte nicht gespeichert werden."
+
+#. Plugin URI of the plugin
+#: arn-smart-ai-content-workspace.php
+msgid "https://arnsmart.com/contix"
+msgstr "https://arnsmart.com/contix"
+
+#. Description of the plugin
+#: arn-smart-ai-content-workspace.php
+msgid "Research notes, content planning and AI-assisted section writing through a WordPress draft."
+msgstr "Recherchenotizen, Inhaltsplanung und KI-gestütztes Schreiben von Abschnitten bis zum WordPress-Entwurf."
+
+#. Author of the plugin
+#: arn-smart-ai-content-workspace.php
+msgid "ARN Smart"
+msgstr "ARN Smart"
+
+#. Author URI of the plugin
+#: arn-smart-ai-content-workspace.php
+msgid "https://arnsmart.com"
+msgstr "https://arnsmart.com"
+
+#. Plugin Name of the plugin
+#: arn-smart-ai-content-workspace.php
+msgid "Contix AI Content Workspace – From Notes to Draft"
+msgstr "Contix AI Content Workspace – From Notes to Draft"
+
+#: includes/admin.php:15
+#: includes/admin.php:187
+msgid "Contix AI Content Workspace"
+msgstr "Contix AI Content Workspace"
+
+#: includes/admin.php:358
+msgid "Complete your notes"
+msgstr "Ergänzen Sie Ihre Notizen"
+
+#: includes/admin.php:359
+msgid "Add what you know about the gaps above. The plan and the sections are written from these notes."
+msgstr "Fügen Sie hinzu, was Sie über die oben genannten Lücken wissen. Der Plan und die Abschnitte werden auf Grundlage dieser Notizen geschrieben."
+
+#: includes/admin.php:373
+msgid "Edit the plan and the text"
+msgstr "Bearbeiten Sie den Plan und den Text"
+
+#: includes/admin.php:374
+msgid "The next section is written from your version. To remove an unwritten section, clear its heading and instructions."
+msgstr "Der nächste Abschnitt wird auf Grundlage Ihrer Fassung geschrieben. Um einen noch nicht geschriebenen Abschnitt zu entfernen, leeren Sie seine Überschrift und seine Anweisungen."
+
+#. translators: %d: section number.
+#: includes/admin.php:413
+#, php-format
+msgid "Section %d heading"
+msgstr "Überschrift von Abschnitt %d"
+
+#: includes/admin.php:417
+#: includes/admin.php:423
+msgid "Writing instructions"
+msgstr "Schreibanweisungen"
+
+#: includes/admin.php:422
+msgid "New section heading (optional)"
+msgstr "Überschrift des neuen Abschnitts (optional)"
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:402
+msgid "An ability that uses AI or creates drafts or pending changes needs a capability that subscribers do not have."
+msgstr "Eine Fähigkeit, die KI verwendet oder Entwürfe oder ausstehende Änderungen erstellt, braucht eine Berechtigung, die Abonnenten nicht haben."
+
+#: includes/arn-free-ai/class-arn-free-ai-abilities.php:831
+msgid "Too many abilities were started at the same moment. Try again shortly."
+msgstr "Es wurden zu viele Fähigkeiten gleichzeitig gestartet. Versuchen Sie es in Kürze erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1093
+msgid "An older version of another ARN Free plugin is still active and keeps its own copy, API key included. Update that plugin, then delete again."
+msgstr "Eine ältere Version eines anderen ARN Free Plugins ist noch aktiv und behält ihre eigene Kopie, einschließlich des API-Schlüssels. Aktualisieren Sie dieses Plugin und löschen Sie dann erneut."
+
+#: includes/arn-free-ai/class-arn-free-ai-admin.php:1138
+msgid "The ARN Free AI settings and keys of this site were deleted. The usage history was kept, because the monthly limit of the network administrator is counted from it."
+msgstr "Die ARN Free AI-Einstellungen und -Schlüssel dieser Website wurden gelöscht. Der Nutzungsverlauf wurde behalten, weil das monatliche Limit des Netzwerk-Administrators daraus berechnet wird."
+
+#: includes/arn-free-ai/view-admin.php:949
+msgid "Delete every ARN Free AI setting and saved key on this site."
+msgstr "Alle ARN Free AI-Einstellungen und gespeicherten Schlüssel auf dieser Website löschen."
+
+#: includes/about-data.php:11
+msgid "Tell other authors how it worked for you."
+msgstr "Berichten Sie anderen Autoren von Ihren Erfahrungen."
+
+#: includes/about-data.php:15
+msgid "A separate plugin for sites that publish regularly."
+msgstr "Ein eigenes Plugin für Websites, die regelmäßig veröffentlichen."
+
+#: includes/about-data.php:17
+msgid "<strong>Your style</strong>, learned from posts you already published"
+msgstr "<strong>Ihr Stil</strong>, gelernt aus Ihren bereits veröffentlichten Beiträgen"
+
+#: includes/about-data.php:18
+msgid "<strong>Source check</strong>: sentences no source supports are listed"
+msgstr "<strong>Quellenprüfung</strong>: Sätze, die keine Quelle belegt, werden aufgelistet"
+
+#: includes/about-data.php:19
+msgid "<strong>Already on your site?</strong> See it before you write the same post twice"
+msgstr "<strong>Schon auf Ihrer Website?</strong> Sehen Sie es, bevor Sie denselben Beitrag zweimal schreiben"
+
+#: includes/about-data.php:20
+msgid "<strong>Internal links</strong> suggested for every article"
+msgstr "<strong>Interne Links</strong>, für jeden Artikel vorgeschlagen"
+
+#: includes/about-data.php:21
+msgid "<strong>Cost shown</strong> before a run starts"
+msgstr "<strong>Kostenanzeige</strong>, bevor ein Durchlauf startet"
+
+#: includes/about-data.php:22
+msgid "<strong>Your workspaces come along</strong> from this plugin"
+msgstr "<strong>Ihre Arbeitsbereiche kommen mit</strong> aus diesem Plugin"
+
+#: includes/about-data.php:27
+msgid "Contix Pro: the last look at an article before the draft is created"
+msgstr "Contix Pro: der letzte Blick auf einen Artikel, bevor der Entwurf erstellt wird"
+
+#: includes/about-data.php:34
+msgid "Elementor widgets, header and footer builder, SEO and schema."
+msgstr "Elementor-Widgets, Header- und Footer-Builder, SEO und Schema."
+
+#: includes/about-data.php:40
+msgid "WebP and AVIF images, made on your own server."
+msgstr "WebP- und AVIF-Bilder, auf Ihrem eigenen Server erstellt."
+
+#: includes/about-data.php:46
+msgid "Visitor intent, triggers, analytics and contact actions."
+msgstr "Besucherabsicht, Auslöser, Analysen und Kontaktaktionen."
+
+#: includes/about-data.php:52
+msgid "Copy posts and pages, find and replace."
+msgstr "Beiträge und Seiten kopieren, suchen und ersetzen."
+
+#: includes/about-data.php:58
+msgid "Short links, redirects, QR codes and local analytics."
+msgstr "Kurzlinks, Weiterleitungen, QR-Codes und lokale Analysen."
+
+#: includes/about-data.php:64
+msgid "Database cleanup with preview and recovery."
+msgstr "Datenbankbereinigung mit Vorschau und Wiederherstellung."
+
+#: includes/about-data.php:70
+msgid "Account protection, plugin decisions and file review."
+msgstr "Kontoschutz, Plugin-Entscheidungen und Dateiprüfung."
+
+#: includes/about-data.php:76
+msgid "The WordPress theme made for Vendix and Elementor."
+msgstr "Das WordPress-Theme für Vendix und Elementor."
+
+#. translators: %s: plugin name.
+#: includes/about.php:20
+#, php-format
+msgid "Rate %s"
+msgstr "%s bewerten"
+
+#: includes/about.php:23
+msgid "Write a review"
+msgstr "Bewertung schreiben"
+
+#: includes/about.php:24
+msgid "Get support"
+msgstr "Support erhalten"
+
+#. translators: %s: name of the Pro plugin.
+#: includes/about.php:31
+#, php-format
+msgid "Get more with %s"
+msgstr "Mehr mit %s"
+
+#: includes/about.php:45
+msgid "More from ARN Smart"
+msgstr "Mehr von ARN Smart"
+
+#: includes/about.php:46
+msgid "Each product works on its own."
+msgstr "Jedes Produkt funktioniert für sich allein."
+
+#: includes/about.php:54
+msgid "Free on WordPress.org"
+msgstr "Kostenlos auf WordPress.org"
+
+#. translators: %s: product name.
+#: includes/about.php:62
+#, php-format
+msgid "See %s"
+msgstr "%s ansehen"
+
+#: includes/admin.php:196
+msgid "About Contix"
+msgstr "Über Contix"
+
+#. translators: %s: constant name.
+#: includes/arn-free-ai/view-admin.php:396
+#, php-format
+msgid "To use the key in wp-config.php, add this address there too, as %s."
+msgstr "Um den Schlüssel in wp-config.php zu verwenden, tragen Sie dort auch diese Adresse ein, und zwar als %s."
